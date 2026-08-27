@@ -1,0 +1,5 @@
+# Auto-generated locked requirements for Mythic Realms
+iniconfig==2.0.0 --hash=sha256:b6a85871a79d2e3b22d2d1b04c6f500e9ffec44fa19a503bb7de35d6248512cd
+packaging==24.0 --hash=sha256:2ddfb5568c8d406145225d799d42e31408bb542902ba3aeb6659e6fa4361897f
+pluggy==1.5.0 --hash=sha256:8f48bd887606e16dac29c0a7cd7066504245da9419d164ba58ea9e3b9da41afc
+pytest==8.2.0 --hash=sha256:12e756ca010ef8ec6bc76ee8a9235e9854ef2ae7fb797c234a9ee6eb51ebaa85
