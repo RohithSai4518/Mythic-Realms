@@ -72,6 +72,10 @@ class GameLogger:
         return cls._instance
 
     @classmethod
+    def get_logger(cls, name: str = "CORE") -> "GameLogger":
+        return cls.get_instance()
+
+    @classmethod
     def initialize(cls, log_dir: str = "logs", log_level: str = "INFO", console_output: bool = True) -> "GameLogger":
         cls._instance = GameLogger(log_dir, log_level, console_output)
         return cls._instance

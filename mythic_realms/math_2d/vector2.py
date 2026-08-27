@@ -74,9 +74,18 @@ class Vector2:
         """Calculate Euclidean magnitude/length of vector."""
         return math.hypot(self.x, self.y)
 
+    def magnitude(self) -> float:
+        return self.length()
+
     def length_sq(self) -> float:
         """Calculate squared magnitude (avoids expensive sqrt for comparisons)."""
         return self.x * self.x + self.y * self.y
+
+    def length_squared(self) -> float:
+        return self.length_sq()
+
+    def magnitude_squared(self) -> float:
+        return self.length_sq()
 
     def normalized(self) -> "Vector2":
         """Return unit vector pointing in same direction, or zero vector if length is zero."""
