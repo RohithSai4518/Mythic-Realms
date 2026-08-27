@@ -1,10 +1,19 @@
 """
-Mythic Realms - Root Game Launcher
+Retro Snake Deluxe - Main Launcher
 ==================================
-Direct entrypoint executing the Mythic Realms game application.
+Runs the desktop GUI application or starts the web server.
 """
 
-from mythic_realms.main import main
+import sys
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1 and sys.argv[1] == "--web":
+        from snake_game.web_server import run_snake_web_server
+        run_snake_web_server(8080)
+    else:
+        try:
+            from snake_game.desktop_app import launch_desktop
+            launch_desktop()
+        except Exception:
+            from snake_game.web_server import run_snake_web_server
+            run_snake_web_server(8080)
