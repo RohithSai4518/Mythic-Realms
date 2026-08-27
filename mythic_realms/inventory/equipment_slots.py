@@ -9,6 +9,8 @@ from typing import Dict, List, Optional
 from mythic_realms.entities.stats import CharacterStats, StatModifier, StatType
 from mythic_realms.inventory.equipment import EquipSlot, Equipment
 
+EquipmentSlot = EquipSlot
+
 
 class EquipmentLoadout:
     """Manages active equipped items and synchronizes stat modifiers."""
