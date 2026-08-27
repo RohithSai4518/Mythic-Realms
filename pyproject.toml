@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mythic-realms"
+version = "1.0.0"
+description = "A massive 2D open-world RPG game featuring an original fantasy universe, deep progression, and modular architecture."
+authors = [{ name = "Mythic Realms Core Team", email = "dev@mythicrealms.internal" }]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=10.0.0",
+    "python-dotenv>=1.0.0",
+    "tabulate>=0.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.1.0",
+]
+
+[project.scripts]
+mythic-realms = "mythic_realms.main:main"
+mythic-tools = "mythic_realms.tools.cli:main"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --strict-markers"
+
+[tool.coverage.run]
+source = ["mythic_realms"]
+omit = ["tests/*", "mythic_realms/tools/*"]
